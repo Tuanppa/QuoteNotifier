@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CE8983852E8BDE2D00D6F52E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE8983842E8BDE2D00D6F52E /* UIKit.framework */; platformFilters = (ios, xros, ); };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CE8983732E8BDC3000D6F52E /* QuoteNotifier.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuoteNotifier.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE8983842E8BDE2D00D6F52E /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CE89838E2E8BE16C00D6F52E /* Exceptions for "QuoteNotifier" folder in "QuoteNotifier" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CE8983722E8BDC3000D6F52E /* QuoteNotifier */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CE8983752E8BDC3000D6F52E /* QuoteNotifier */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CE89838E2E8BE16C00D6F52E /* Exceptions for "QuoteNotifier" folder in "QuoteNotifier" target */,
+			);
 			path = QuoteNotifier;
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE8983852E8BDE2D00D6F52E /* UIKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +52,7 @@
 			isa = PBXGroup;
 			children = (
 				CE8983752E8BDC3000D6F52E /* QuoteNotifier */,
+				CE8983832E8BDE2D00D6F52E /* Frameworks */,
 				CE8983742E8BDC3000D6F52E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +63,14 @@
 				CE8983732E8BDC3000D6F52E /* QuoteNotifier.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CE8983832E8BDE2D00D6F52E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CE8983842E8BDE2D00D6F52E /* UIKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
